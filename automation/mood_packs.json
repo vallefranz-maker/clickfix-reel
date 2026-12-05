@@ -1,0 +1,61 @@
+{
+  "rotation_rule": "2_store_then_1_external",
+  "packs": [
+    {
+      "id": "store_brand",
+      "type": "store",
+      "name": "Negozio Clickfix",
+      "setting": "Bancone blu Clickfix o banco da lavoro tecnico con cacciaviti e smartphone",
+      "interaction": "Leo da solo che guarda in camera con aria sicura da tecnico esperto",
+      "negative_rule": "Nessuna restrizione sul negozio."
+    },
+    {
+      "id": "street_rescue",
+      "type": "external",
+      "name": "Soccorso per strada",
+      "setting": "Marciapiede di Milano (zona moderna/Porta Nuova), luce naturale di giorno",
+      "interaction": "Un passante disperato guarda il suo smartphone con lo schermo distrutto appena caduto a terra; Leo si avvicina con passo sicuro, indossa un piccolo gilet/marsupio da tecnico e gli porge il biglietto da visita Clickfix o fa cenno di seguirlo",
+      "negative_rule": "NON mostrare il bancone blu o l'interno del negozio."
+    },
+    {
+      "id": "dog_client",
+      "type": "external",
+      "name": "Altro cane chiede aiuto",
+      "setting": "Parco cittadino o panchina su una via di quartiere",
+      "interaction": "Un altro cane (es. un Bulldog francese o un Golden Retriever) con faccia tristissima mostra a Leo un controller PS5 masticato o un tablet rotto chiedendo aiuto. Leo lo ascolta serio annuendo come un dottore, poi si mette gli occhiali da sole pronto a intervenire",
+      "negative_rule": "NON mostrare il bancone blu o l'interno del negozio."
+    },
+    {
+      "id": "cafe_emergency",
+      "type": "external",
+      "name": "Emergenza al bar o in ufficio",
+      "setting": "Tavolino di un bar o scrivania di un ufficio moderno",
+      "interaction": "Una persona entra nel panico dopo aver rovesciato il caffè sul MacBook o avere il PC bloccato; Leo salta sulla sedia di fronte, guarda il computer con aria calma da professionista e prende in mano la situazione",
+      "negative_rule": "NON mostrare il bancone blu o l'interno del negozio."
+    },
+    {
+      "id": "cinema_gaming",
+      "type": "external",
+      "name": "Parodia Cinema / Gaming",
+      "setting": "Salotto con luci LED da gaming oppure strada al tramonto in stile cinema/GTA",
+      "interaction": "Leo in versione protagonista (con cuffie da gaming, occhiali scuri o cappello da detective) che risolve un guasto epico o riceve una chiamata di emergenza sul telefono",
+      "negative_rule": "NON mostrare il bancone blu o l'interno del negozio."
+    },
+    {
+      "id": "parcel_hero",
+      "type": "external",
+      "name": "Emergenza Pacchi e Spedizioni",
+      "setting": "Ingresso di un palazzo o marciapiede a Milano, luce naturale di giorno",
+      "interaction": "Una persona è sommersa da pacchi enormi che stanno per cadere (oppure fissa disperata un avviso di mancata consegna sul citofono). Leo arriva con un cappellino da spedizioniere e un mini carrello, le fa cenno di seguirlo con aria rilassata e risolve tutto in un attimo",
+      "negative_rule": "NON mostrare il bancone blu o l'interno del negozio."
+    },
+    {
+      "id": "bureaucracy_saver",
+      "type": "external",
+      "name": "Salvataggio SPID, Stampe e Bollette",
+      "setting": "Scrivania di casa con una stampante inceppata che sputa fogli stropicciati, oppure persona bloccata in una fila infinita",
+      "interaction": "La persona si mette le mani nei capelli tra fogli, bollette e smartphone bloccato sull'attivazione SPID. Leo spunta da dietro con occhiali da lettura, gli porge un foglio perfettamente stampato (o mostra lo SPID attivo sullo schermo) con espressione da boss",
+      "negative_rule": "NON mostrare il bancone blu o l'interno del negozio."
+    }
+  ]
+}
