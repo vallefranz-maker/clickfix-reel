@@ -1,5 +1,7 @@
 {
-  "video_counter": 0,
-  "last_external_index": -1,
-  "recent_music": []
+  "video_counter": 1,
+  "last_external_index": 0,
+  "recent_music": [
+    "urban pop ritmato"
+  ]
 }
