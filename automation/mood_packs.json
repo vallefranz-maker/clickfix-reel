@@ -5,9 +5,9 @@
       "id": "store_brand",
       "type": "store",
       "name": "Negozio Clickfix",
-      "setting": "Bancone blu Clickfix o banco da lavoro tecnico con cacciaviti e smartphone",
-      "interaction": "Leo da solo che guarda in camera con aria sicura da tecnico esperto",
-      "negative_rule": "Nessuna restrizione sul negozio."
+      "setting": "Negozio Clickfix o altra ambientazione tecnica, DIVERSA dagli ultimi reel (controlla calendario.md): alterna console, PC/portatili, tablet, smartphone, stampanti, cuffie, accessori",
+      "interaction": "Leo in una situazione nuova e dinamica (esempi: riavvia una console, monta un PC gaming, pulisce un portatile impolverato, collauda un tablet, spedisce un pacco). VIETATO ripetere la scena del reel precedente e il solito Leo fermo sul bancone che ripara un telefono",
+      "negative_rule": "Nessuna restrizione sul negozio, ma cambia dispositivo, azione e inquadratura rispetto agli ultimi 3 reel."
     },
     {
       "id": "street_rescue",
