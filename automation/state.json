@@ -2,8 +2,18 @@
   "video_counter": 9,
   "last_external_index": 4,
   "recent_music": [
+    "lo-fi tecnico rilassato",
     "pop",
     "ukulele acustico solare",
     "lo-fi gaming notturno"
+  ],
+  "scene_index": 1,
+  "recent_scenes": [
+    "console_salotto"
+  ],
+  "recent_devices": [
+    "pacchi",
+    "smartphone",
+    "console"
   ]
 }

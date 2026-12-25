@@ -8,7 +8,9 @@ Per il video di oggi DEVI rispettare rigorosamente questi parametri:
 
 SCELTA MUSICA:
 Scegli la traccia/genere musicale più adatta al tono e al ritmo della scena di oggi (adattandola al nostro sistema audio attuale).
-VINCOLO ANTI-RIPETIZIONE: NON scegliere nessuna delle ultime 3 tracce/generi già usati: {{recent_music}}.
+VINCOLO ANTI-RIPETIZIONE: NON scegliere nessuno dei generi usati di recente (ultime 6 tracce): {{recent_music}}.
+
+Il dispositivo e la scena di oggi devono essere DIVERSI da quelli degli ultimi reel: non ripetere inquadratura, azione o oggetto.
 
 Genera in output:
 1. PROMPT_FLOW: Descrizione visiva cinematografica, dinamica e coerente con il volto di Leo (Pomerania marrone) e con l'interazione richiesta. Dai un'azione chiara nei primi 2 secondi.

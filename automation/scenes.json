@@ -1,0 +1,245 @@
+{
+ "rule": "rotazione a indice con scene sempre diverse: stesso dispositivo non ripetuto nelle ultime 3, negozio circa 1 volta su 4",
+ "scenes": [
+  {
+   "id": "console_salotto",
+   "pack": "cinema_gaming",
+   "kind": "external",
+   "device": "console",
+   "setting": "Salotto serale con luci LED viola e blu da gaming, divano, TV sullo sfondo",
+   "interaction": "Leo con cuffie da gaming su un divano: la console bianca si pianta (luce rossa e sbuffo di polvere), Leo la riavvia con la zampa e col naso, la luce diventa blu e guarda in camera fiero",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Console KO? Leo c'è",
+   "music": [
+    "lo-fi gaming notturno",
+    "synthwave",
+    "chiptune 8-bit"
+   ]
+  },
+  {
+   "id": "pc_gaming_cameretta",
+   "pack": "cinema_gaming",
+   "kind": "external",
+   "device": "PC gaming",
+   "setting": "Cameretta gamer con tastiera RGB, monitor e case con ventole luminose",
+   "interaction": "Leo con occhiali da gamer infila una scheda video luminosa nel PC aperto, preme il tasto di accensione e le ventole RGB si accendono in sequenza; guarda in camera soddisfatto",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "PC gaming? Ci pensa Leo",
+   "music": [
+    "synthwave",
+    "funk leggero",
+    "elettronica minimal"
+   ]
+  },
+  {
+   "id": "portatile_caffe",
+   "pack": "cafe_emergency",
+   "kind": "external",
+   "device": "portatile",
+   "setting": "Tavolino di un bar moderno di Milano, luce naturale",
+   "interaction": "Un caffè si rovescia vicino a un portatile aperto e una persona si dispera (si vedono solo le mani); Leo salta sulla sedia, asciuga la tastiera con un tovagliolo e capovolge il portatile con aria da professionista",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Caffè sul portatile?",
+   "music": [
+    "bossa nova ironica",
+    "lounge jazz",
+    "swing da bar"
+   ]
+  },
+  {
+   "id": "negozio_tablet",
+   "pack": "store_brand",
+   "kind": "store",
+   "device": "tablet",
+   "setting": "Banco da lavoro del negozio Clickfix con ventose e cacciaviti",
+   "interaction": "Leo toglie con una ventosa lo schermo di un tablet, lo sostituisce con uno nuovo e lo accende con la zampa mostrando lo schermo luminoso",
+   "negative_rule": "Nessuna restrizione sul negozio, ma cambia dispositivo, azione e inquadratura rispetto agli ultimi reel.",
+   "title": "Tablet rotto? Leo",
+   "music": [
+    "pop acustico solare",
+    "funky leggero",
+    "lo-fi tecnico rilassato"
+   ]
+  },
+  {
+   "id": "strada_smartphone",
+   "pack": "street_rescue",
+   "kind": "external",
+   "device": "smartphone",
+   "setting": "Marciapiede di Milano zona moderna, luce naturale di giorno",
+   "interaction": "Un passante (inquadrato solo in parte) fissa lo smartphone con lo schermo distrutto caduto a terra; Leo con un piccolo marsupio da tecnico arriva sicuro e gli porge un biglietto da visita blu",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Schermo rotto? Leo arriva",
+   "music": [
+    "urban pop ritmato",
+    "indie energico",
+    "jazz swing cittadino"
+   ]
+  },
+  {
+   "id": "cane_controller",
+   "pack": "dog_client",
+   "kind": "external",
+   "device": "controller",
+   "setting": "Panchina in un parco cittadino, luce naturale",
+   "interaction": "Un Bulldog francese tristissimo mostra a Leo un controller masticato; Leo annuisce serio come un dottore, poi si mette gli occhiali da sole pronto a intervenire",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Anche i cani chiamano Leo",
+   "music": [
+    "ukulele giocoso",
+    "commedia pizzicato",
+    "folk allegro"
+   ]
+  },
+  {
+   "id": "stampante_spid",
+   "pack": "bureaucracy_saver",
+   "kind": "external",
+   "device": "stampante",
+   "setting": "Scrivania di casa con stampante inceppata e fogli stropicciati",
+   "interaction": "Una persona (solo le mani) è disperata tra fogli e bollette; Leo con occhiali da lettura sblocca la stampante, estrae un foglio perfetto e lo porge con espressione da boss",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Stampe e SPID? Leo",
+   "music": [
+    "swing da ufficio",
+    "pop anni 80",
+    "elettronica minimal"
+   ]
+  },
+  {
+   "id": "negozio_pc",
+   "pack": "store_brand",
+   "kind": "store",
+   "device": "PC desktop",
+   "setting": "Banco da lavoro del negozio con un PC desktop aperto e polveroso",
+   "interaction": "Leo spolvera con un pennello le ventole di un PC aperto sollevando una nuvola di polvere, poi lo accende e le luci RGB si illuminano; guarda in camera",
+   "negative_rule": "Nessuna restrizione sul negozio, ma cambia dispositivo, azione e inquadratura rispetto agli ultimi reel.",
+   "title": "PC lento? Leo pulisce",
+   "music": [
+    "funk leggero",
+    "pop acustico solare",
+    "synthwave"
+   ]
+  },
+  {
+   "id": "pacchi_ingresso",
+   "pack": "parcel_hero",
+   "kind": "external",
+   "device": "pacchi",
+   "setting": "Ingresso di un palazzo a Milano, luce naturale di giorno",
+   "interaction": "Una persona (solo parzialmente inquadrata) è sommersa da pacchi che stanno per cadere; Leo con cappellino da spedizioniere e mini carrello le fa cenno di seguirlo e sistema tutto",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Pacchi? Ci pensa Leo",
+   "music": [
+    "marcetta allegra",
+    "ska veloce",
+    "funk postale"
+   ]
+  },
+  {
+   "id": "smartwatch_parco",
+   "pack": "street_rescue",
+   "kind": "external",
+   "device": "smartwatch",
+   "setting": "Parco urbano di Milano al mattino, sentiero con alberi",
+   "interaction": "Un runner si ferma frustrato davanti al suo smartwatch che non si accende; Leo con fascia sportiva gli mostra come riavviarlo tenendo premuto il tasto con la zampa",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Smartwatch KO? Leo",
+   "music": [
+    "indie energico",
+    "urban pop ritmato",
+    "folk allegro"
+   ]
+  },
+  {
+   "id": "tablet_cucina",
+   "pack": "cafe_emergency",
+   "kind": "external",
+   "device": "tablet",
+   "setting": "Cucina di casa luminosa con farina sul piano di lavoro",
+   "interaction": "Un tablet con la ricetta cade nella farina; Leo con cappello da cuoco lo pulisce con un pennello da cucina e lo rimette in piedi, poi annusa soddisfatto",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Ricetta KO? Ci pensa Leo",
+   "music": [
+    "bossa nova ironica",
+    "commedia pizzicato",
+    "lounge jazz"
+   ]
+  },
+  {
+   "id": "negozio_batteria",
+   "pack": "store_brand",
+   "kind": "store",
+   "device": "smartphone",
+   "setting": "Bancone blu del negozio Clickfix con luce di vetrina",
+   "interaction": "Leo sostituisce la batteria di uno smartphone con pinzette minuscole e poi lo collega al caricatore: sullo schermo compare la batteria piena e Leo alza la zampa vittorioso",
+   "negative_rule": "Nessuna restrizione sul negozio, ma cambia dispositivo, azione e inquadratura rispetto agli ultimi reel.",
+   "title": "Batteria? Facile",
+   "music": [
+    "pop acustico solare",
+    "lo-fi tecnico rilassato",
+    "funky leggero"
+   ]
+  },
+  {
+   "id": "detective_portatile",
+   "pack": "cinema_gaming",
+   "kind": "external",
+   "device": "portatile",
+   "setting": "Ufficio notturno in stile film noir con luci al neon e pioggia alla finestra",
+   "interaction": "Leo con cappello da detective e lente d'ingrandimento indaga su un portatile che non parte, trova la causa (un cavo scollegato), lo ricollega e lo schermo si illumina",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Il caso del portatile",
+   "music": [
+    "trailer epico ironico",
+    "suspense comica",
+    "jazz swing cittadino"
+   ]
+  },
+  {
+   "id": "cane_console_portatile",
+   "pack": "dog_client",
+   "kind": "external",
+   "device": "console portatile",
+   "setting": "Giardinetto di quartiere con panchina e luce dorata",
+   "interaction": "Un Golden Retriever con aria sconsolata porge a Leo una console portatile con lo schermo spento; Leo la prende, la ricarica con un powerbank e la restituisce accesa",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Anche i cani gamer",
+   "music": [
+    "ukulele giocoso",
+    "chiptune 8-bit",
+    "folk allegro"
+   ]
+  },
+  {
+   "id": "cuffie_ufficio",
+   "pack": "cafe_emergency",
+   "kind": "external",
+   "device": "cuffie wireless",
+   "setting": "Scrivania di un ufficio moderno con open space sfocato",
+   "interaction": "Una persona (solo le mani) cerca invano le cuffie wireless che non si collegano; Leo le prende, tiene premuto il pulsante, e si sentono (effetto sonoro) due bip di connessione riuscita",
+   "negative_rule": "NON mostrare il bancone blu né l'interno del negozio Clickfix.",
+   "title": "Cuffie mute? Leo",
+   "music": [
+    "elettronica minimal",
+    "pop anni 80",
+    "swing da ufficio"
+   ]
+  },
+  {
+   "id": "negozio_controller",
+   "pack": "store_brand",
+   "kind": "store",
+   "device": "controller",
+   "setting": "Banco da lavoro del negozio con controller smontato e saldatore",
+   "interaction": "Leo in occhiali protettivi ripara il joystick di un controller con un minuscolo saldatore e lo collauda premendo i tasti con la zampa",
+   "negative_rule": "Nessuna restrizione sul negozio, ma cambia dispositivo, azione e inquadratura rispetto agli ultimi reel.",
+   "title": "Controller? Riparato",
+   "music": [
+    "funky leggero",
+    "lo-fi tecnico rilassato",
+    "pop acustico solare"
+   ]
+  }
+ ]
+}
