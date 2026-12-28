@@ -1,19 +1,21 @@
 {
-  "video_counter": 9,
+  "video_counter": 10,
   "last_external_index": 4,
   "recent_music": [
     "lo-fi tecnico rilassato",
     "pop",
     "ukulele acustico solare",
-    "lo-fi gaming notturno"
+    "lo-fi gaming notturno",
+    "synthwave"
   ],
-  "scene_index": 1,
+  "scene_index": 2,
   "recent_scenes": [
-    "console_salotto"
+    "console_salotto",
+    "pc_gaming_cameretta"
   ],
   "recent_devices": [
-    "pacchi",
     "smartphone",
-    "console"
+    "console",
+    "PC gaming"
   ]
 }
